@@ -1,0 +1,53 @@
+{
+  description = "Entorno de desarrollo Odoo 18 para Torneria";
+
+  inputs = {
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-24.11";
+  };
+
+  outputs = { self, nixpkgs }:
+
+  let
+    system = "x86_64-linux";
+    pkgs = import nixpkgs { inherit system; config.allowUnfree = true; };
+
+    mkOdooScript = name: path: pkgs.writeShellScriptBin name (builtins.readFile path);
+
+    # Creamos un paquete para cada comando
+    odooStart = mkOdooScript "start-odoo" ./bin/start-odoo.sh;
+    odooInit  = mkOdooScript "init-odoo"  ./bin/init-odoo.sh;
+    odooClean = mkOdooScript "clean-odoo" ./bin/clean-odoo.sh;
+    odooDesktop = mkOdooScript "crear-desktop-file" ./bin/crear_desktop_file.sh;
+
+  in {
+    devShells.${system}.default = pkgs.mkShell {
+      nativeBuildInputs = with pkgs; [
+        odoo
+        postgresql
+        python3
+        firefox
+        netcat # chequeo de disponibilidad de puerto 8069(o el que use odoo) para ejecutar firefox
+        cloudflared
+
+        #Scripts como paquetes/derivaciones de sistema
+        odooStart
+        odooInit
+        odooClean
+        odooDesktop
+      ];
+
+      shellHook = ''
+        echo "--- Entorno ERP Torneria Activado ---"
+        export ODOO_ADDONS_PATH="$(pwd)/custom_addons"
+        export ODOO_DATA_DIR="$(pwd)/.odoo_data"
+        export DB_NAME="torneria_db"
+        export ODOO_PORT="8074"
+
+        crear-desktop-file # Ejecucion del bash que crea el acceso directo y le da permisos de ejecucion
+        
+        echo "Comandos disponibles: start-odoo, init-odoo, clean-odoo"
+      '';
+    };
+  };
+
+}
