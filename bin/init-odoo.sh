@@ -11,7 +11,6 @@ odoo server -d "$DB_NAME" \
   -i base \
   --db_host=127.0.0.1 \
   --xmlrpc-interface=0.0.0.0 \
-  --addons-path="$ODOO_ADDONS_PATH" \
   --data-dir="$ODOO_DATA_DIR" \
   --without-demo=all \
   --stop-after-init
@@ -19,17 +18,15 @@ odoo server -d "$DB_NAME" \
 #2 Se agregan las traducciones a español
 odoo server -d "$DB_NAME" \
   --db_host=127.0.0.1 \
-  --addons-path="$ODOO_ADDONS_PATH" \
   --data-dir="$ODOO_DATA_DIR" \
   --load-language=es_AR \
   --stop-after-init
 
 #3 Se cargan los modulos elegidos (falta modulo custom)
 odoo server -d "$DB_NAME" \
-  -i contacts,project \
+  -i contacts,project,crm,mrp,stock,website \
   --db_host=127.0.0.1 \
   --xmlrpc-interface=0.0.0.0 \
-  --addons-path="$ODOO_ADDONS_PATH" \
   --data-dir="$ODOO_DATA_DIR" \
   --without-demo=all \
   --stop-after-init
