@@ -1,0 +1,14 @@
+# Nix / Direnv
+.direnv/
+result
+result-*
+
+# Odoo Runtime & DB local
+.env
+data/
+*.log
+*.sqlite
+
+# Python / Bytecode
+__pycache__/
+*.py[cod]
