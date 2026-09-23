@@ -14,10 +14,10 @@
     mkOdooScript = name: path: pkgs.writeShellScriptBin name (builtins.readFile path);
 
     # Creamos un paquete para cada comando
-    odooStart = mkOdooScript "start-odoo" ./bin/start-odoo.sh;
-    odooInit  = mkOdooScript "init-odoo"  ./bin/init-odoo.sh;
-    odooClean = mkOdooScript "clean-odoo" ./bin/clean-odoo.sh;
-    odooDesktop = mkOdooScript "crear-desktop-file" ./bin/crear_desktop_file.sh;
+    odooStart = mkOdooScript "start-odoo" ./apps/odoo/bin/start-odoo.sh;
+    odooInit  = mkOdooScript "init-odoo"  ./apps/odoo/bin/init-odoo.sh;
+    odooClean = mkOdooScript "clean-odoo" ./apps/odoo/bin/clean-odoo.sh;
+    odooDesktop = mkOdooScript "crear-desktop-file" ./apps/odoo/bin/crear_desktop_file.sh;
 
   in {
     devShells.${system}.default = pkgs.mkShell {
@@ -38,8 +38,8 @@
 
       shellHook = ''
         echo "--- Entorno ERP Torneria Activado ---"
-        export ODOO_ADDONS_PATH="$(pwd)/custom_addons"
-        export ODOO_DATA_DIR="$(pwd)/.odoo_data"
+        export ODOO_ADDONS_PATH="$(pwd)/apps/odoo/custom_addons"
+        export ODOO_DATA_DIR="$(pwd)/apps/odoo/.odoo_data"
         export DB_NAME="torneria_db"
         export ODOO_PORT="8074"
 
