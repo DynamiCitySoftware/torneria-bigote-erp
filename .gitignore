@@ -12,3 +12,6 @@ data/
 # Python / Bytecode
 __pycache__/
 *.py[cod]
+
+.venv/
+apps/filtro-de-leads/.venv/

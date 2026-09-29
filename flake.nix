@@ -1,5 +1,5 @@
 {
-  description = "Entorno de desarrollo Odoo 18 para Torneria";
+  description = "Entorno de desarrollo Odoo 18 y Microservicios para Torneria";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-24.11";
@@ -20,33 +20,60 @@
     odooDesktop = mkOdooScript "crear-desktop-file" ./apps/odoo/bin/crear_desktop_file.sh;
 
   in {
-    devShells.${system}.default = pkgs.mkShell {
-      nativeBuildInputs = with pkgs; [
-        odoo
-        postgresql
-        python3
-        firefox
-        netcat # chequeo de disponibilidad de puerto 8069(o el que use odoo) para ejecutar firefox
-        cloudflared
+    devShells.${system} = {
+      
+      # 1. Entorno Raíz / Infraestructura Global (ERP)
+      default = pkgs.mkShell {
+        nativeBuildInputs = with pkgs; [
+          odoo
+          postgresql
+          python3
+          firefox
+          netcat # chequeo de disponibilidad de puerto 8069(o el que use odoo) para ejecutar firefox
+          cloudflared
 
-        #Scripts como paquetes/derivaciones de sistema
-        odooStart
-        odooInit
-        odooClean
-        odooDesktop
-      ];
+          #Scripts como paquetes/derivaciones de sistema
+          odooStart
+          odooInit
+          odooClean
+          odooDesktop
+        ];
 
-      shellHook = ''
-        echo "--- Entorno ERP Torneria Activado ---"
-        export ODOO_ADDONS_PATH="$(pwd)/apps/odoo/custom_addons"
-        export ODOO_DATA_DIR="$(pwd)/apps/odoo/.odoo_data"
-        export DB_NAME="torneria_db"
-        export ODOO_PORT="8074"
+        shellHook = ''
+          echo "--- Entorno ERP Torneria Activado ---"
+          export ODOO_ADDONS_PATH="$(pwd)/apps/odoo/custom_addons"
+          export ODOO_DATA_DIR="$(pwd)/apps/odoo/.odoo_data"
+          export DB_NAME="torneria_db"
+          export ODOO_PORT="8074"
 
-        crear-desktop-file # Ejecucion del bash que crea el acceso directo y le da permisos de ejecucion
-        
-        echo "Comandos disponibles: start-odoo, init-odoo, clean-odoo"
-      '';
+          crear-desktop-file # Ejecucion del bash que crea el acceso directo y le da permisos de ejecucion
+          
+          echo "Comandos disponibles: start-odoo, init-odoo, clean-odoo"
+        '';
+      };
+
+      # 2. Entorno Aislado para el microservicio (FastAPI/uv)
+      filtro-de-leads = pkgs.mkShell {
+        nativeBuildInputs = with pkgs; [
+          python3
+          uv
+        ];
+
+        shellHook = ''
+          echo "--- Entorno Microservicio: filtro-de-leads Activado ---"
+          echo "Python $(python3 --version) | uv $(uv --version)"
+          
+          if [ ! -d ".venv" ]; then
+            echo "Aviso: No se detectó un entorno virtual."
+            echo "Inicializá el proyecto ejecutando:"
+            echo "  uv init --app ."
+            echo "  uv add fastapi uvicorn pydantic httpx"
+          else
+            echo "Entorno virtual detectado."
+            echo "Para levantar el servidor ejecutá: uv run uvicorn main:app --reload --port 8080"
+          fi
+        '';
+      };
     };
   };
 

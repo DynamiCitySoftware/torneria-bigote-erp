@@ -26,7 +26,7 @@ odoo server -d "$DB_NAME" \
 
 #3 Se cargan los modulos elegidos (falta modulo custom)
 odoo server -d "$DB_NAME" \
-  -i contacts,project,crm,mrp,stock,website,torneria_core \
+  -i contacts,project,crm,mrp,stock,website,sale_management,base_automation,account,maintenance,torneria_core \
   --db_host=127.0.0.1 \
   --xmlrpc-interface=0.0.0.0 \
   --addons-path="$ODOO_ADDONS_PATH" \
