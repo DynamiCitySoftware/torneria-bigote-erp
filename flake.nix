@@ -59,6 +59,12 @@
           uv
         ];
 
+        env = {
+          ODOO_URL = "http://127.0.0.1:8074";
+          ODOO_DB = "torneria_db";
+          ODOO_USER = "admin";
+        };
+
         shellHook = ''
           echo "--- Entorno Microservicio: filtro-de-leads Activado ---"
           echo "Python $(python3 --version) | uv $(uv --version)"
