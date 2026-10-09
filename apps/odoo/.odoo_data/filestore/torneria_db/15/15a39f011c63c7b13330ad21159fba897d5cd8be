@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PYVOBJECT//NONSGML Version 1//EN
+BEGIN:VEVENT
+UID:20261006T060149Z - 49368@dc-os
+DTSTART:20260830T080000
+DTEND:20260830T180000
+ATTENDEE:MAILTO:lab.argostau@gmail.com
+ATTENDEE:MAILTO:empresas.weiss@gmail.com
+CREATED:20261006T060149Z
+DESCRIPTION:## 30 de agosto de 2026\n\n[10:49 a. m.] **Tú:** [Mensaje de v
+ oz]\n\n[11:09 a. m.] **Tú:** Sobre tratamientos Térmicos y todo lo que u
+ no quisiera  saber de engranajes\, micromécanica\, herramientas de corte
+ s y mucho más\, te recomiendo que de vez en cuando pases a ver algo del c
+ ontenido de https://www.youtube.com/@Clickspring [1]\n\n[3:43 p. m.] **Ale
+  Bigote Weiss:** [Mensaje de voz]\n\n[3:44 p. m.] **Ale Bigote Weiss:** [M
+ ensaje de voz]\n\n[3:52 p. m.] **Tú:** [Mensaje de voz]\n\n[4:10 p. m.] *
+ *Ale Bigote Weiss:** [Mensaje de voz]\n\n[4:10 p. m.] **Ale Bigote Weiss:*
+ * [Mensaje de album]\n\n[4:10 p. m.] **Ale Bigote Weiss:** [Imagen]\n\n[4:
+ 10 p. m.] **Ale Bigote Weiss:** [Imagen]\n\n[4:10 p. m.] **Ale Bigote Weis
+ s:** [Imagen]\n\n[4:10 p. m.] **Ale Bigote Weiss:** [Imagen]\n\n[4:10 p. m
+ .] **Ale Bigote Weiss:** [Imagen]\n\n[4:10 p. m.] **Ale Bigote Weiss:** [M
+ ensaje de voz]\n\n[4:12 p. m.] **Tú:**\n> _Ale Bigote Weiss: [album]_\nSi
+  tiene bien precio y  si tenés el dinero te diría que compres\n\n[4:13 
+ p. m.] **Tú:** Buen precio quise decir\n\n[4:20 p. m.] **Tú:** Las chapa
+ s siempre se pican\, a no ser que los hagas de Inoxidable\, Cada unos 10 a
+ ños se suele renovar los fierros y las resistencias según el uso\, pero 
+ el Horno (los ladrillos) si son buenos pasan más de 50 de servicio y los 
+ peores duran uno 30 años\n\n[4:21 p. m.] **Tú:** Ese Horno tiene muy poc
+ o uso y fue muy bien cuidado por lo que se ve\n\n\n[1] https://www.youtube
+ .com/@Clickspring
+DTSTAMP:20261006T060149Z
+ORGANIZER;CN=Guillermo Fabian Enriques:MAILTO:lab.argostau@gmail.com
+SUMMARY:Ale Weiss - tratamientos Termicos
+END:VEVENT
+END:VCALENDAR

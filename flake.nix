@@ -80,6 +80,36 @@
           fi
         '';
       };
+
+      # Entorno Aislado para el bot de WhatsApp (FastAPI/uv)
+      wapp-bot = pkgs.mkShell {
+        nativeBuildInputs = with pkgs; [
+          python3
+          uv
+        ];
+
+        # Variables base
+        env = {
+          PORT = "8081";
+          VERIFY_TOKEN = "token"; # Para validar el webhook de Meta
+          WHATSAPP_API_URL = "https://graph.facebook.com/v19.0/";
+        };
+
+        shellHook = ''
+          echo "--- Entorno Microservicio: wapp-bot Activado ---"
+          echo "Python $(python3 --version) | uv $(uv --version)"
+          
+          if [ ! -d "apps/wapp-bot/.venv" ]; then
+            echo "Aviso: No se detectó un entorno virtual en wapp-bot."
+            echo "Navegá a apps/wapp-bot e inicializá el proyecto:"
+            echo "  uv init --app ."
+            echo "  uv add fastapi uvicorn pydantic httpx pydantic-settings"
+          else
+            echo "Entorno virtual detectado."
+            echo "Para levantar el servidor ejecutá: uv run uvicorn app.main:app --reload --port \$PORT"
+          fi
+        '';
+      };
     };
   };
 

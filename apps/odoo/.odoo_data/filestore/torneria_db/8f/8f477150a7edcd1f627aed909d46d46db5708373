@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PYVOBJECT//NONSGML Version 1//EN
+BEGIN:VEVENT
+UID:20261006T060932Z - 2245@dc-os
+DTSTART:20260824T080000
+DTEND:20260824T180000
+ATTENDEE:MAILTO:lab.argostau@gmail.com
+ATTENDEE:MAILTO:empresas.weiss@gmail.com
+CREATED:20261006T060932Z
+DESCRIPTION:## 24 de agosto de 2026\n\n[9:29 a. m.] **Tú:** Un brazo robó
+ tico para soldadura de precisión tipo LASER\, necesita alta resolución s
+ in perdida de pasos o holguras acumuladas que no se compensan. En la prác
+ tica lo ves en el día a día en tu Molí\, una alta resolución determin
+ ística se dice en robótica.  Este brazo muestra como se puede lograr es
+  propósito sin sacrificar velocidad de reacción\, fluidez de movimiento 
+ compuesto continuo\, velocidad absoluta de punto de trabajo.\nhttps://www.
+ youtube.com/watch?v=HN_9YfSDf6k [1]\nPara lograr maquinas-herramientas pre
+ cisas como esta\, que combinan una relación  resolución\, precisión y 
+ potencia tienen un nombre en común "Trasmisiones epicicloides" y la estre
+ lla en la fabricación de ellas suele ser un equipo de electro-erosionado 
+ como el tuyo.\nPero esto mejora aún más cuando se hacen Servomotores Epi
+ ciloidales.\nHoy Tenés casi todo lo necesario para que ese sea tu puerta 
+ de entrada al mundo Industrial de la producción seriada... y los equipos 
+ que te faltan son muy pocos de fácil construcción\, por ejemplo el horno
+  para tratamientos térmico a los materiales.\nSoy un convencido que en En
+ tre Ríos Podemos hacerlo\, al Igual que lo hace Córdoba\, Mendoza\, Rosa
+ rio\, o San Pablo.\nSolo falta creernos que si podemos hacerlo...\n\n[9:30
+  a. m.] **Tú:** https://www.stagnoligears.com/es/noticias-y-eventos/como-
+ funcionan-los-reductores-cicloidales/ [2]\n\n[5:53 p. m.] **Tú:** https:/
+ /www.youtube.com/shorts/VhUg4LfDC1c [3]\n\n[6:23 p. m.] **Ale Bigote Weiss
+ :** [Mensaje de voz]\n\n[6:23 p. m.] **Ale Bigote Weiss:** [Mensaje de voz
+ ]\n\n[6:24 p. m.] **Ale Bigote Weiss:** [Mensaje de voz]\n\n[6:25 p. m.] *
+ *Ale Bigote Weiss:** [Mensaje de voz]\n\n[6:25 p. m.] **Ale Bigote Weiss:*
+ * [Mensaje de voz]\n\n[6:26 p. m.] **Ale Bigote Weiss:** [Mensaje de voz]\
+ n\n[6:26 p. m.] **Tú:**\n> _Ale Bigote Weiss: Mensaje de voz_\nSi es lo m
+ ás recomendable\n\n[6:31 p. m.] **Tú:** [Mensaje de voz]\n\n[6:35 p. m.]
+  **Tú:** [Mensaje de voz]\n\n[6:37 p. m.] **Tú:** [Mensaje de voz]\n\n[6
+ :43 p. m.] **Tú:** https://www.youtube.com/watch?v=XasThxf_YGo [4]\n\n[7:
+ 10 p. m.] **Tú:** Ale\, cuando pensamos en Ingeniería Robótica de Brazo
+ s de carga pensamos en siempre en contrapesos dinámicos Así como veras e
+ ste Brazo de carga del  Yaskawa MH900 que levanta 900 kg de carga https:/
+ /youtu.be/hMAvbu9OzwI?t=420 [5]\n\n[7:14 p. m.] **Tú:** Recuerda que hay 
+ 3 tipos de Brazos\, Carga\, Manipulación y Mixtos\nNo necesariamente los 
+ hace que sean Robot\, porque para serlo necesita poder resolver problemas 
+ por si solo con su propia inteligencia. Sino tienen inteligencias son sola
+ mente Autómatas\, tema más que interesante para exponer en tu canal.\n\n
+ [7:36 p. m.] **Tú:** Aquí te encontré algo que sí te darás cuenta por
+ que esto sí es un Robot Manipulador\, creo que que te darás cuenta cual 
+ es la diferencia con un brazo autómata de manipulación  cuando hay algu
+ ien que le rompe el esquema de armado y puede continuar de cualquier situa
+ ción imprevista\, cosa que un autómata no tiene la capacidad de resolver
+ .\nEn este caso hay Visión artificial corriendo en paralelo.\nhttps://www
+ .youtube.com/shorts/Yng98R4DFfs [6]\n\n[8:11 p. m.] **Tú:** Manipulación
+  y Carga\, El típico paletizadora de carga o alimentador/extracción de p
+ iezas de los procesos industriales\nPor eso usan pantógrafo de paralelogr
+ amo para simplificar el control del programa de la manipulación de la Cin
+ emática Inversa. Posiblemente uno de estos reemplazó al tuyo\, fíjate q
+ ue menos pesos en las articulaciones es mas peso que se puede cargar en tr
+ abajo.\nhttps://www.youtube.com/shorts/7zulEPAIL1c [7]\n\n\n\n[1] https://
+ www.youtube.com/watch?v=HN_9YfSDf6k\n[2] https://www.stagnoligears.com/es/
+ noticias-y-eventos/como-funcionan-los-reductores-cicloidales/\n[3] https:/
+ /www.youtube.com/shorts/VhUg4LfDC1c\n[4] https://www.youtube.com/watch?v=X
+ asThxf_YGo\n[5] https://youtu.be/hMAvbu9OzwI?t=420\n[6] https://www.youtub
+ e.com/shorts/Yng98R4DFfs\n[7] https://www.youtube.com/shorts/7zulEPAIL1c
+DTSTAMP:20261006T060932Z
+ORGANIZER;CN=Guillermo Fabian Enriques:MAILTO:lab.argostau@gmail.com
+SUMMARY:Ale Weiss - Robot soldadora
+END:VEVENT
+END:VCALENDAR

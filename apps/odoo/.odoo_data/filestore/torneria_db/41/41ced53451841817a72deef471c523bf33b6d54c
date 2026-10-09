@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PYVOBJECT//NONSGML Version 1//EN
+BEGIN:VEVENT
+UID:20261006T070147Z - 30000@dc-os
+DTSTART:20261212T080000
+DTEND:20261212T180000
+ATTENDEE:MAILTO:lab.argostau@gmail.com
+ATTENDEE:MAILTO:empresas.weiss@gmail.com
+ATTENDEE:MAILTO:andreslarrondobuno@gmail.com
+CREATED:20261006T070147Z
+DESCRIPTION:## 12 de septiembre de 2026\n\n[1:38 p. m.] **Tú:** Chat del v
+ ivo resuelto.\n\n[2:03 p. m.] **Ale Bigote Weiss:**\n> _Tú: Chat del vivo
+  resuelto._\n[Mensaje de voz]\n\n[2:14 p. m.] **Tú:** Dame un minuto que 
+ estoy Trabajando con Andrés\n\n[4:55 p. m.] **Ale Bigote Weiss:** [Mensaj
+ e de voz]\n\n[4:59 p. m.] **Tú:** [Mensaje de voz]\n\n[5:00 p. m.] **Tú:
+ ** [Mensaje de voz]\n\n[5:24 p. m.] **Ale Bigote Weiss:** [Mensaje de voz]
+ \n\n[5:24 p. m.] **Ale Bigote Weiss:** [Mensaje de voz]\n\n[5:25 p. m.] **
+ Ale Bigote Weiss:** [Mensaje de voz]\n\n[5:33 p. m.] **Tú:** Mirá\, teng
+ o a mi sobrina del 8 de marzo también. Ella se le dio por nacer a las 3 d
+ e la tarde durante una tormenta con tanta lluvia que casi nace nadando\, P
+ or eso desde chiquita le digo Mi sirenita. ya está toda una señorita cas
+ i. no recuerdo si ya cumplió los 11 o los 10 años pero por ahí anda.\n\
+ n[5:37 p. m.] **Ale Bigote Weiss:** [Mensaje de voz]
+DTSTAMP:20261006T070147Z
+ORGANIZER;CN=Guillermo Fabian Enriques:MAILTO:lab.argostau@gmail.com
+SUMMARY:Ale Weiss - Arquitectura ERP/Modelos de Negocios
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PYVOBJECT//NONSGML Version 1//EN
+BEGIN:VEVENT
+UID:20261006T060328Z - 19754@dc-os
+DTSTART:20260826T170000Z
+DTEND:20260826T200000Z
+ATTENDEE:MAILTO:lab.argostau@gmail.com
+ATTENDEE:MAILTO:empresas.weiss@gmail.com
+CREATED:20261006T060328Z
+DESCRIPTION:Estaba planificada una hora y quiso seguir hasta que las obliga
+ ciones lo llamaron
+DTSTAMP:20261006T060328Z
+ORGANIZER;CN=Guillermo Fabian Enriques:MAILTO:lab.argostau@gmail.com
+SUMMARY:Ale Weiss - Mesa Mentoría 00
+END:VEVENT
+END:VCALENDAR
