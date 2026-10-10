@@ -5,11 +5,11 @@
     'summary': 'Extiende el formulario de contacto web para adjuntar planos y vincularlos al Lead',
     'author': 'Tornería Bigote',
     'depends': [
-        'website_crm', # Dependencia estricta: asegura que el módulo nativo se instale primero
+        'base', 'website', 'crm', 'website_crm' # Dependencia estricta: asegura que el módulo nativo se instale primero
     ],
     'data': [
         # Acá inyectaremos las vistas XML en la Fase 3.
-        # 'views/contact_templates.xml', 
+        'views/contact_templates.xml', 
     ],
     'installable': True,
     'application': False,

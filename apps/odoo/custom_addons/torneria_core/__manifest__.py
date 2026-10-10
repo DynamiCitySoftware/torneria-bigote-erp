@@ -1,5 +1,5 @@
 {
-    'name': 'Colegio Core',
+    'name': 'Torneria Core',
     'version': '18.0.1.0.0',
     'summary': 'Configuración base y datos iniciales para Torneria Bigote',
     'category': 'Administration',
