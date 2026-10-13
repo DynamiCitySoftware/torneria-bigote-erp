@@ -18,6 +18,7 @@
     odooInit  = mkOdooScript "init-odoo"  ./apps/odoo/bin/init-odoo.sh;
     odooClean = mkOdooScript "clean-odoo" ./apps/odoo/bin/clean-odoo.sh;
     odooDesktop = mkOdooScript "crear-desktop-file" ./apps/odoo/bin/crear_desktop_file.sh;
+    runTool     = mkOdooScript "run-tool"             ./apps/odoo/bin/run-tool.sh;
 
   in {
     devShells.${system} = {
@@ -37,6 +38,7 @@
           odooInit
           odooClean
           odooDesktop
+          runTool
         ];
 
         shellHook = ''

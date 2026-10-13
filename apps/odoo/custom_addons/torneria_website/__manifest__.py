@@ -7,11 +7,12 @@
     'depends': [
         'base', 'website', 'crm', 'website_crm' # Dependencia estricta: asegura que el módulo nativo se instale primero
     ],
-    'data': [
-        # Acá inyectaremos las vistas XML en la Fase 3.
+    'data': [ # inyeccion de vistas
+        'data/website_data.xml',
         'views/contact_templates.xml', 
     ],
     'installable': True,
     'application': False,
     'auto_install': False,
+    'post_init_hook': 'setup_default_language',
 }
