@@ -47,10 +47,13 @@
           export ODOO_DATA_DIR="$(pwd)/apps/odoo/.odoo_data"
           export DB_NAME="torneria_db"
           export ODOO_PORT="8074"
+          
+          export SMTP_HOST="127.0.0.1"
+          export SMTP_PORT="1025"
 
           crear-desktop-file # Ejecucion del bash que crea el acceso directo y le da permisos de ejecucion
           
-          echo "Comandos disponibles: start-odoo, init-odoo, clean-odoo"
+          echo "Comandos disponibles: start-odoo, init-odoo, clean-odo, run-tool [nombre tool]"
         '';
       };
 
@@ -93,7 +96,9 @@
         # Variables base
         env = {
           PORT = "8081";
-          VERIFY_TOKEN = "token"; # Para validar el webhook de Meta
+          VERIFY_TOKEN = "token_de_torneria_seguro"; # Para validar el webhook de Meta
+          PHONE_NUMBER_ID=1412854611903772;
+          WHATSAPP_TOKEN="EAAXAIF911BABSsvImhmZCf6Ojri9yynNbBZA6ygq61AzqVuvyfrcClHnjZC3cYUwIpezie3pWvPrekdsaUmOL3ebAHTTHk5EDeAkGJcRXHE9olByKmWytt3GqvWZCO6vWhbxMPZCg7HL708nhU6VZAUncqqbEDq2SEiqVvHy7RNqVBBOl4jA6ENZAUOAZBibrsX8kwZDZD";
           WHATSAPP_API_URL = "https://graph.facebook.com/v19.0/";
         };
 

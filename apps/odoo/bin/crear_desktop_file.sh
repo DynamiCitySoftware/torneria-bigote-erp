@@ -4,7 +4,7 @@
 
 PRJ_ROOT="$(pwd)"
 DESKTOP_DIR="$HOME/.local/share/applications"
-DESKTOP_FILE="$DESKTOP_DIR/colegio-odoo.desktop"
+DESKTOP_FILE="$DESKTOP_DIR/torneria-odoo.desktop"
 
 # Aseguramos que la carpeta de aplicaciones del usuario existe
 mkdir -p "$DESKTOP_DIR"
@@ -16,7 +16,7 @@ LAUNCH_CMD="firefox http://localhost:8071"
 
 cat <<EOF > "$DESKTOP_FILE"
 [Desktop Entry]
-Name=Odoo Colegio ($(basename "$PRJ_ROOT"))
+Name=Odoo Torneria ($(basename "$PRJ_ROOT"))
 Comment=Abrir interfaz web de Odoo 18 (Colegio de Arquitectos)
 Exec=$LAUNCH_CMD
 Icon=$PRJ_ROOT/img/odoo.png

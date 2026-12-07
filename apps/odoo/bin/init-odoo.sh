@@ -24,7 +24,7 @@ odoo server -d "$DB_NAME" \
   --load-language=es_AR \
   --stop-after-init
 
-#3 Se cargan los modulos elegidos (falta modulo custom)
+#3 Se cargan los modulos elegidos 
 odoo server -d "$DB_NAME" \
   -i contacts,project,crm,mrp,stock,website,sale_management,base_automation,account,maintenance,torneria_core \
   --db_host=127.0.0.1 \
