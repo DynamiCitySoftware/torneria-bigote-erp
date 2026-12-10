@@ -1,3 +1,4 @@
+# Ruta: apps/filtro-de-leads/app/services/odoo_client.py en PC SV - reemplazar TODO el archivo
 import httpx
 from app.config import settings
 
@@ -28,18 +29,29 @@ class OdooClient:
             return res_json["result"]
 
     async def authenticate(self) -> int:
-        """Autentica contra la DB de Odoo y retorna el UID del usuario."""
+        """Autentia contra la DB de Odoo y retorna el UID del usuario."""
         return await self._json_rpc("common", "authenticate", [self.db, self.user, self.password, {}])
 
-    async def create_lead(self, name: str, contact_name: str, phone: str, description: str, channel: str) -> int:
+    async def create_lead(self, name: str, contact_name: str, phone: str, description: str, channel: str, cantidad: int | None = None, link_plano: str | None = None) -> int:
         """Crea una oportunidad en crm.lead y retorna su ID."""
         uid = await self.authenticate()
-        
+
+        # Se guarda cantidad y link en description para no exigir módulo custom.
+        # VALOR GENERICO link_plano: ej link de Drive con PDF o DXF.
+        lineas_extra = []
+        if cantidad is not None:
+            lineas_extra.append(f"Cantidad: {cantidad}")
+        if link_plano:
+            lineas_extra.append(f"Plano: {link_plano.strip()}")
+        descripcion_full = description
+        if lineas_extra:
+            descripcion_full = descripcion_full + "\n" + "\n".join(lineas_extra)
+
         lead_data = {
             "name": f"Consulta: {name} ({channel})",
             "partner_name": contact_name,
             "mobile": phone,
-            "description": description,
+            "description": descripcion_full,
             "user_id": False, # Queda asignado al equipo, sin un usuario vendedor específico de entrada
         }
 

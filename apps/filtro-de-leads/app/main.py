@@ -1,3 +1,4 @@
+# Ruta: apps/filtro-de-leads/app/main.py en PC SV - reemplazar TODO el archivo
 import re
 from fastapi import FastAPI, HTTPException
 from app.schemas import LeadInbound, LeadResponse
@@ -27,14 +28,16 @@ async def receive_lead(lead: LeadInbound):
     try:
         # 1. Sanitización de datos
         phone_clean = sanitize_phone(lead.telefono)
-        
+
         # 2. Inyección directa a Odoo CRM via JSON-RPC
         odoo_id = await odoo_client.create_lead(
             name=lead.nombre_contacto,
             contact_name=lead.nombre_contacto,
             phone=phone_clean,
             description=f"Origen: {lead.canal_origen}\nDetalle: {lead.mensaje}",
-            channel=lead.canal_origen
+            channel=lead.canal_origen,
+            cantidad=lead.cantidad,
+            link_plano=lead.link_plano
         )
 
         return LeadResponse(
@@ -45,4 +48,3 @@ async def receive_lead(lead: LeadInbound):
 
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Error procesando el lead: {str(e)}")
-
